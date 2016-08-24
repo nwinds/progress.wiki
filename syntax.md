@@ -15,8 +15,10 @@ syntax
 
 ### repeat - end/leave
 - ***label***
+
 ### available
 - ***record***
+
 ### leave
 ### prompt-for
 
